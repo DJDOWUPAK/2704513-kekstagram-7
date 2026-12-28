@@ -115,4 +115,4 @@ const createPhotos = function () {
 
 // Генерируем массив фотографий
 const photos = createPhotos();
-console.log(photos);
+window.photos = photos;
