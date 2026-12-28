@@ -10,5 +10,5 @@ function isPalindrome(str) {
   return cleanStr === reversedStr;
 }
 
-console.log(checkStringLength('kekstagram', 10));
-console.log(isPalindrome('шалаш'));
+checkStringLength('kekstagram', 10);
+isPalindrome('шалаш');
