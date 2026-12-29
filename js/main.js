@@ -1,7 +1,8 @@
 import { DESCRIPTIONS } from './data.js';
 import { createPhotos } from './generate.js';
+import { renderPhotos } from './render.js';
 
-// Генерируем массив фотографий
 const photos = createPhotos(DESCRIPTIONS);
 
 window.photos = photos;
+renderPhotos(photos);
